@@ -1,0 +1,439 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Veredas Verdes</title>
+  <link rel="icon" href="img/logo_transparente_negro.png" type="image/png">
+  <script src="https://cdn.tailwindcss.com"></script>
+  <script>
+    tailwind.config = {
+      theme: {
+        extend: {},
+      },
+      plugins: [
+        require('@tailwindcss/aspect-ratio'),
+      ],
+    }
+  </script>
+</head>
+<body class="bg-lime-200 text-black overflow-x-hidden"> 
+  
+  <div id="sidebar" class="fixed top-0 left-0 h-full w-64 bg-lime-800 text-white transform -translate-x-full transition-transform duration-300 ease-in-out z-50">
+    <div class="p-4 border-b border-lime-700 flex justify-between items-center">
+      <h3 class="text-xl font-bold italic">Menú</h3>
+      <button id="close-sidebar-button" class="text-white hover:text-gray-200">
+        <svg class="w-6 h-6" fill="none" stroke="currentColor" viewBox="0 0 24 24" xmlns="http://www.w3.org/2000/svg">
+          <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M6 18L18 6M6 6l12 12"></path>
+        </svg>
+      </button>
+    </div>
+    <ul class="flex flex-col p-4 italic">
+      <li><a href="#inicio" class="block py-2 px-4 hover:bg-lime-700 rounded">Inicio</a></li>
+      <li><a href="#horarios" class="block py-2 px-4 hover:bg-lime-700 rounded">Horarios</a></li> <li><a href="#nosotros" class="block py-2 px-4 hover:bg-lime-700 rounded">Nosotros</a></li>
+      <li><a href="#misionyvision" class="block py-2 px-4 hover:bg-lime-700 rounded">Mision y Vision</a></li>
+      <li><a href="#ministerios" class="block py-2 px-4 hover:bg-lime-700 rounded">Ministerios</a></li>
+      <li><a href="#lideres" class="block py-2 px-4 hover:bg-lime-700 rounded">Líderes</a></li>
+      <li><a href="#actividades" class="block py-2 px-4 hover:bg-lime-700 rounded">Actividades</a></li>
+      <li><a href="#videos-seccion" class="block py-2 px-4 hover:bg-lime-700 rounded">Videos</a></li> <li><a href="#fundadores" class="block py-2 px-4 hover:bg-lime-700 rounded">Fundadores</a></li>
+      <li><a href="#ubicacion" class="block py-2 px-4 hover:bg-lime-700 rounded">Ubicación</a></li>
+      <li><a href="#contactos" class="block py-2 px-4 hover:bg-lime-700 rounded">Contactos</a></li>
+    </ul>
+  </div>
+
+  <header class="fixed top-0 left-0 w-full bg-lime-800 shadow-md z-40"> 
+    <nav class="container mx-auto flex justify-between items-center p-4">
+      <button id="open-sidebar-button" class="text-white hover:text-lime-400 focus:outline-none">
+        <svg class="w-8 h-8" fill="none" stroke="currentColor" viewBox="0 0 24 24" xmlns="http://www.w3.org/2000/svg">
+          <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M4 6h16M4 12h16M4 18h16"></path>
+        </svg>
+      </button>
+
+      <a href="#inicio" class="ml-auto">
+        <img src="img/logo_transparente_negro.png" alt="Logo Iglesia" class="h-12 w-auto">
+      </a>
+    </nav>
+  </header>
+
+  <main class="relative z-10"> 
+    <section id="inicio"
+             class="h-screen relative flex items-center justify-center text-center px-4 pt-16"
+             style="background-image: url('img/areasverdes.jpg'); background-size: cover; background-position: center;">
+      <div class="absolute inset-0 bg-black/40"></div>
+
+      <div class="relative z-10 max-w-3xl">
+        <h2 class="text-4xl md:text-6xl font-bold mb-4 text-white italic drop-shadow-lg">Bienvenidos a la Iglesia Cristiana Veredas Verdes</h2>
+        <p class="mb-6 text-white italic">Un lugar para crecer en la fe del Señor</p>
+        <a href="#nosotros" class="bg-white text-lime-800 px-6 py-3 rounded-lg font-semibold shadow hover:bg-gray-200">Conócenos</a>
+        <p class="mt-6 text-white italic text-lg drop-shadow-md">
+          "Porque los caminos del hombre están ante los ojos de Jehová,  
+          y Él considera todas sus veredas." <br>
+          <span class="font-semibold">Proverbios 5:21</span>
+        </p>
+      </div>
+    </section>
+
+    <section id="horarios" class="px-6 py-16 bg-lime-200">
+      <div class="max-w-4xl mx-auto text-center">
+        <h2 class="text-3xl font-bold text-lime-800 mb-8 italic">Nuestros Horarios</h2>
+        <div class="grid gap-6 md:grid-cols-2 lg:grid-cols-4">
+          
+          <div class="bg-white border-l-4 border-lime-800 p-6 rounded-2xl shadow hover:shadow-lg transition">
+            <p class="font-semibold text-lg text-lime-800">Servicio</p>
+            <p class="text-gray-600">Domingos 9:00 am - 11:30 am</p>
+          </div>
+
+          <div class="bg-white border-l-4 border-lime-800 p-6 rounded-2xl shadow hover:shadow-lg transition">
+            <p class="font-semibold text-lg text-lime-800">Intercesión</p>
+            <p class="text-gray-600"> Miercoles 6:30 pm - 8:00 pm</p>
+          </div>
+          
+          <div class="bg-white border-l-4 border-lime-800 p-6 rounded-2xl shadow hover:shadow-lg transition">
+            <p class="font-semibold text-lg text-lime-800">Ayuno</p>
+            <p class="text-gray-600">Jueves 9:30 am - 11:30 am</p>
+          </div>
+          
+          <div class="bg-white border-l-4 border-lime-800 p-6 rounded-2xl shadow hover:shadow-lg transition">
+            <p class="font-semibold text-lg text-lime-800">Reunión de Caballeros</p>
+            <p class="text-gray-600">Cada 15 días - Viernes 6:30 pm</p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section id="nosotros" class="container mx-auto py-20 px-6">
+      <h2 class="text-3xl font-bold text-center mb-10 text-lime-800 shadow italic">Sobre Nosotros</h2>
+       <p class="text-lg text-gray-700 leading-relaxed mb-6">
+        La Iglesia Cristiana <span class="font-semibold text-lime-600">Veredas Verdes</span> fue fundada en el año 
+        <span class="font-bold">2017</span>, con el propósito de ser un lugar de encuentro con Dios, 
+        de apoyo a las familias y de crecimiento espiritual para toda la comunidad.
+      </p>
+      <p class="text-lg text-gray-700 leading-relaxed mb-6">
+        Nuestros fundadores, <span class="font-semibold">el Pastor Francisco Velásquez</span> 
+        y <span class="font-semibold">Clemencia Vargas</span>, iniciaron este ministerio con un pequeño grupo 
+        de creyentes que soñaban con compartir el amor de Cristo en cada hogar.
+      </p>
+      <p class="text-lg text-gray-700 leading-relaxed mb-6">
+        Hoy, después de <span class="font-bold">8 años</span>, seguimos comprometidos en ser una iglesia viva 
+        que acompaña, enseña y guía a todos aquellos que buscan caminar en la fe del Señor.
+      </p>
+      <p class="text-lg text-gray-700 leading-relaxed">
+        Actualmente, la iglesia está bajo la dirección espiritual de 
+        <span class="font-semibold">los Pastores Jhon Castiblanco y Ángela Velásquez</span>, 
+        quienes continúan con la visión de llevar el mensaje de esperanza y amor a cada familia.
+      </p>
+    </section>
+
+   <section id="misionyvision" class="py-12 bg-lime-200">
+      <div class="max-w-5xl mx-auto px-6 grid md:grid-cols-2 gap-10">
+
+        <div class="bg-white rounded-2xl shadow-lg relative overflow-hidden">
+          <div class="bg-lime-800 h-20 rounded-t-2xl flex justify-center items-center relative">
+            <div class="absolute -bottom-8 bg-white p-4 rounded-full shadow-lg">
+              <svg xmlns="http://www.w3.org/2000/svg" class="h-10 w-10 text-lime-800" fill="none" viewBox="0 0 24 24" stroke="currentColor">
+                <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M12 4v16m8-8H4"/>
+              </svg>
+            </div>
+          </div>
+          <div class="pt-12 px-6 pb-6 text-gray-700 text-justify leading-relaxed">
+            <h2 class="text-xl font-bold text-center mb-4">Misión</h2>
+            <p>
+              La Iglesia Cristiana Veredas Verdes existe para alcanzar familias para Jesucristo 
+              por medio de la predicación del evangelio de Dios con el fin de hacer discípulos 
+              que sirvan al Señor en Espíritu y en verdad, llenos del Espíritu Santo y que anden 
+              en fe y amor. <span class="font-semibold">(Mt. 28:18-20)</span>
+            </p>
+          </div>
+        </div>
+
+        <div class="bg-white rounded-2xl shadow-lg relative overflow-hidden">
+          <div class="bg-lime-800 h-20 rounded-t-2xl flex justify-center items-center relative">
+            <div class="absolute -bottom-8 bg-white p-4 rounded-full shadow-lg">
+              <svg xmlns="http://www.w3.org/2000/svg" class="h-10 w-10 text-lime-800" fill="none" viewBox="0 0 24 24" stroke="currentColor">
+                <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M5 13l4 4L19 7"/>
+              </svg>
+            </div>
+          </div>
+          <div class="pt-12 px-6 pb-6 text-gray-700 text-justify leading-relaxed">
+            <h2 class="text-xl font-bold text-center mb-4">Visión</h2>
+            <p>
+              Ser una iglesia que impacte a la comunidad mostrando el amor de Cristo, 
+              formando discípulos comprometidos con la palabra de Dios y generando un 
+              cambio positivo en las familias y la sociedad, para la gloria del Señor.
+            </p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section id="ministerios" class="bg-lime-200 py-20 px-6">
+      <h2 class="text-3xl font-bold text-center mb-10 text-lime-800 italic">Nuestros Ministerios</h2>
+      <div class="grid md:grid-cols-3 gap-8 container mx-auto">
+        <div class="bg-white shadow-lg rounded-lg overflow-hidden transform hover:scale-105 transition">
+          <img src="img/pasotres.jpeg"  alt="Ministerio Pastoral" class="h-40 w-full object-cover">
+          <div class="p-4">
+            <h3 class="font-bold text-lg text-center italic">Ministerio Pastoral</h3>
+          </div>
+        </div>
+        <div class="bg-white shadow-lg rounded-lg overflow-hidden transform hover:scale-105 transition">
+          <img src="img/grup-alabanza.jpeg"  alt="Ministerio de Alabanza" class="h-40 w-full object-cover">
+          <div class="p-4">
+            <h3 class="font-bold text-lg text-center italic">Ministerio de Alabanza</h3>
+          </div>
+        </div>
+        <div class="bg-white shadow-lg rounded-lg overflow-hidden transform hover:scale-105 transition">
+          <img src="img"  alt="Ministerio de Servidores" class="h-40 w-full object-cover">
+          <div class="p-4">
+            <h3 class="font-bold text-lg text-center italic">Ministerio de Servidores</h3>
+          </div>
+        </div>
+        <div class="bg-white shadow-lg rounded-lg overflow-hidden transform hover:scale-105 transition">
+          <img src="img"  alt="Ministerio de Maestros" class="h-40 w-full object-cover">
+          <div class="p-4">
+            <h3 class="font-bold text-lg text-center italic">Ministerio de Maestros</h3>
+          </div>
+        </div>
+        <div class="bg-white shadow-lg rounded-lg overflow-hidden transform hover:scale-105 transition">
+          <img src="img/jovenes.jpeg"  alt="Ministerio de Jóvenes" class="h-40 w-full object-cover">
+          <div class="p-4">
+            <h3 class="font-bold text-lg text-center italic">Ministerio de Jóvenes</h3>
+          </div>
+        </div>
+      </div> 
+    </section>
+
+    <section id="lideres" class="py-12 bg-lime-200">
+      <h2 class="text-2xl font-bold text-center mb-8 text-lime-800 italic">Líderes de Ministerios</h2>
+      <div class="flex justify-center gap-8 flex-wrap"> 
+        <div class="text-center">
+          <img src="img/sarai.jpeg" alt="Líder Sarai Adams" class="w-32 h-32 rounded-full object-cover mx-auto">
+          <p class="mt-4 font-semibold">Sarai Adams</p>
+          <p class="text-sm text-gray-600">Lider de Maestros</p>
+        </div>
+        <div class="text-center">
+          <img src="img/angela.jpeg" alt="Líder Angela Velasquez" class="w-32 h-32 rounded-full object-cover mx-auto">
+          <p class="mt-4 font-semibold">Angela Velasquez</p>
+          <p class="text-sm text-gray-600">Lider de Alabanza</p>
+        </div>
+        <div class="text-center">
+          <img src="img/jhon222.jpeg" alt="Líder Jhon Castiblanco" class="w-32 h-32 rounded-full object-cover mx-auto">
+          <p class="mt-4 font-semibold">Jhon Castiblanco</p>
+          <p class="text-sm text-gray-600">Pastor Principal</p>
+        </div>
+        <div class="text-center">
+          <img src="img/josmir222.jpeg" alt="Líder Josmir Mejia" class="w-32 h-32 rounded-full object-cover mx-auto">
+          <p class="mt-4 font-semibold">Josmir Mejia</p>
+          <p class="text-sm text-gray-600">Lider de Jóvenes</p>
+        </div>
+      </div>
+    </section>
+
+    <section id="actividades" class="bg-lime-200 py-20 px-6">
+      <h2 class="text-3xl font-bold text-center mb-10 text-lime-800 italic">Nuestras Actividades</h2>
+      <div class="grid md:grid-cols-3 gap-8 container mx-auto">
+        <div class="bg-white shadow-lg rounded-lg overflow-hidden transform hover:scale-105 transition">
+          <img src="img/camp_niños.jpeg"  alt="Campamento de Niños" class="h-40 w-full object-cover">
+          <div class="p-4">
+            <h3 class="font-bold text-lg text-center italic">Campamento de Niños</h3>
+                <p class="mt-4 text-center">Proverbios 20:11</p>
+          <p class="text-sm text-gray-600 text-center ">Por sus obras el niño se da a conocer, si su conducta es pura y recta.</p>
+          </div>
+        </div>
+        <div class="bg-white shadow-lg rounded-lg overflow-hidden transform hover:scale-105 transition">
+          <img src="img/salida_de_damas.jpeg"  alt="Reunión de Damas" class="h-40 w-full object-cover">
+          <div class="p-4">
+            <h3 class="font-bold text-lg text-center italic">Reunión de Damas</h3>
+             <p class="mt-4 text-center">Proverbios 31:26</p>
+          <p class="text-sm text-gray-600 text-center ">Cuando habla, lo hace con sabiduría; cuando instruye, lo hace con amor.</p>
+          </div>
+        </div>
+        <div class="bg-white shadow-lg rounded-lg overflow-hidden transform hover:scale-105 transition">
+          <img src="img/camp_jovenes.jpeg"  alt="Campamento de Jóvenes" class="h-40 w-full object-cover">
+          <div class="p-4">
+            <h3 class="font-bold text-lg text-center italic">Campamento de Jóvenes</h3>
+                <p class="mt-4 text-center">salmo 71:5</p>
+          <p class="text-sm text-gray-600 text-center ">Tú,Soberano Señor, has sido mi esperanza; en ti has confiado desde mi juventud.</p>
+          </div>
+        </div>
+        <div class="bg-white shadow-lg rounded-lg overflow-hidden transform hover:scale-105 transition">
+          <img src="img/dominical.jpeg"  alt="Dominical" class="h-40 w-full object-cover">
+          <div class="p-4">
+            <h3 class="font-bold text-lg text-center italic">Dominical</h3>
+              <p class="mt-4 text-center"> Marcos 10:14</p>
+          <p class="text-sm text-gray-600 text-center ">Dejad los niños venir... porque de los tales es el reino de Dios.</p>
+          </div>
+          
+        </div>
+        <div class="bg-white shadow-lg rounded-lg overflow-hidden transform hover:scale-105 transition">
+          <img src="img/sala_cuna.jpeg"  alt="Actividades Sala Cuna" class="h-40 w-full object-cover">
+          <div class="p-4">
+            <h3 class="font-bold text-lg text-center italic">Actividades Sala Cuna</h3>
+              <p class="mt-4 text-center"> Salmo 127:3</p>
+          <p class="text-sm text-gray-600 text-center ">He aquí, herencia de Jehová son los hijos; recompensa el fruto del vientre.</p>
+        
+          </div>
+        </div>
+        <div class="bg-white shadow-lg rounded-lg overflow-hidden transform hover:scale-105 transition">
+          <img src="img/dia_cometas.jpeg"  alt="Día de Cometas" class="h-40 w-full object-cover">
+          <div class="p-4">
+            <h3 class="font-bold text-lg text-center italic">Día de Cometas</h3>
+            <p class="mt-4 text-center"> Salmo 16:11</p>
+          <p class="text-sm text-gray-600 text-center ">Tu me das a conocer la senda de la vida; me llenaras de gozo en tu presencia, de placeres eternos a tu diestra.</p>
+          </div>
+        </div>
+        <div class="bg-white shadow-lg rounded-lg overflow-hidden transform hover:scale-105 transition">
+          <img src="img/aniversario.jpeg"  alt="Aniversario Iglesia" class="h-40 w-full object-cover">
+          <div class="p-4">
+            <h3 class="font-bold text-lg text-center italic">Aniversario Iglesia</h3>
+            <p class="mt-4 text-center">Salmo 100:2 </p>
+          <p class="text-sm text-gray-600 text-center ">Sirvan a Jehová con alegría; vengan ante él con cánticos de alegría.</p>
+          </div>
+        </div>
+        <div class="bg-white shadow-lg rounded-lg overflow-hidden transform hover:scale-105 transition">
+          <img src="img/familia.jpeg"  alt="Día de la Familia" class="h-40 w-full object-cover">
+          <div class="p-4">
+            <h3 class="font-bold text-lg text-center italic">Día de la Familia</h3>
+            <p class="mt-4 text-center">Romanos 12:10 </p>
+          <p class="text-sm text-gray-600 text-center ">Dedíquense a amar con ternura a sus hermanos en la fe como miembros de una misma familia.</p>
+          </div>
+        </div>
+        <div class="bg-white shadow-lg rounded-lg overflow-hidden transform hover:scale-105 transition">
+          <img src="img/talleres_padres.jpeg"  alt="Talleres para Padres" class="h-40 w-full object-cover">
+          <div class="p-4">
+            <h3 class="font-bold text-lg text-center italic">Talleres para Padres</h3>
+             <p class="mt-4 text-center">Proverbios 22:6 </p>
+          <p class="text-sm text-gray-600 text-center ">Instruye al niño en su camino, y aun cuando fuere viejo no se apartará de él.</p>
+          </div>
+        </div>
+      </div> 
+    </section>
+
+    <section id="videos-seccion" class="py-12 bg-lime-200 text-center">
+      <h2 class="text-2xl font-bold mb-6 text-lime-800 italic">Reels</h2>
+      <p class="text-center text-black mt-10 font-bold   ">DIA DE LAS COMETAS</p>
+      
+      <div class="mx-auto rounded-lg shadow-lg w-full max-w-2xl aspect-w-16 aspect-h-9">
+        <video controls class="w-full h-full object-cover">
+          <source src="videos/vid_dia_cometas.mp4" type="video/mp4">
+          
+        </video>
+      </div>
+    </section>
+      
+      <div class="mx-auto rounded-lg shadow-lg w-full max-w-2xl aspect-w-16 aspect-h-9">
+         <p class="text-center text-black mt-10 font-bold   ">CENA DE PAREJAS</p>
+        <video controls class="w-full h-full object-cover">
+          <source src="videos/video-dia-pareja.mp4" type="video/mp4">
+          
+        </video>
+      </div>
+    </section>
+
+
+
+      <div class="mx-auto rounded-lg shadow-lg w-full max-w-2xl aspect-w-16 aspect-h-9">
+         <p class="text-center text-black mt-10 font-bold   ">SALIDA DE DAMAS</p>
+        <video controls class="w-full h-full object-cover">
+          <source src="videos/SALIDA_DAMAS.mp4" type="video/mp4">
+          
+        </video>
+      </div>
+    </section>
+
+    
+
+    <section id="fundadores" class="py-12 bg-lime-200">
+      <div class="max-w-5xl mx-auto text-center">
+        <h2 class="text-3xl font-bold mb-8 text-lime-800 italic">Nuestros Fundadores</h2>
+        <p class="text-center mb-8 text-black font-bold" >Pastor Francisco Velásquez y Clemencia Vargas</p>
+        <p class="text-center mb-8">Gracias por Todo ❤️</p>
+        <div class="grid grid-cols-1 md:grid-cols-2 gap-8">
+          <div class="bg-white rounded-2xl shadow p-6">
+            <img src="img/pas1.jpeg" alt="Fundador 1" 
+                 class="w-full h-80 object-cover rounded-lg mb-4">
+          </div>
+          <div class="bg-white rounded-2xl shadow p-6">
+            <img src="img/pas2.jpeg" alt="Fundador 2" 
+                 class="w-full h-80 object-cover rounded-lg mb-4">
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section id="ubicacion" class="bg-lime-200 py-20 px-6">
+      <div class="container mx-auto text-center">
+        <h2 class="text-3xl font-bold text-lime-800 mb-6 italic">Nuestra Ubicación</h2>
+        <p class="text-gray-600 mb-6">Visítanos en: Cl. 17 #489 - Barrio los angeles  Madrid, Cundinamarca</p>
+        <div class="grid md:grid-cols-3 gap-6">
+          <div class="overflow-hidden rounded-2xl shadow-lg">
+            <img src="img/iglesia_3.jpeg" alt="Fachada de la iglesia" 
+                 class="w-full h-64 object-cover transition-transform duration-300 hover:scale-110">
+          </div>
+          <div class="overflow-hidden rounded-2xl shadow-lg">
+            <img src="img/foto_iglesia_1.jpeg" alt="Interior de la iglesia" 
+                 class="w-full h-64 object-cover transition-transform duration-300 hover:scale-110">
+          </div>
+          <div class="overflow-hidden rounded-2xl shadow-lg">
+            <img src="img/foto_iglesia2.jpeg" alt="Evento en la iglesia" 
+                 class="w-full h-64 object-cover transition-transform duration-300 hover:scale-110">
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <div class="overflow-hidden rounded-2xl shadow-lg mx-auto max-w-4xl mb-20"> <iframe 
+        src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d3976.223849767597!2d-74.28189508821935!3d4.74087199276922!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x8e3f9d510e1189ed%3A0xc3f17d23d85d77ac!2sCl.%2017%20%234-89%2C%20Madrid%2C%20Cundinamarca!5e0!3m2!1ses!2sco!4v1709400000000!5m2!1ses!2sco"
+        width="100%" 
+        height="400" 
+        style="border:0;" 
+        allowfullscreen="" 
+        loading="lazy" 
+        referrerpolicy="no-referrer-when-downgrade">
+      </iframe>
+    </div>
+
+    <section id="contactos" class="py-16 bg-cover bg-center text-white" style="background-image: url('img/areasverdes.jpg');">
+      <div class="bg-black bg-opacity-60 p-10 max-w-3xl mx-auto rounded-2xl">
+        <h2 class="text-3xl font-bold mb-6">Contáctanos</h2>
+        <p class="mb-4">📞 +57 311 2368581</p>
+        <p class="mb-4">📧 icveredasverdes@gmail.com</p>
+        <p>🙏 ¡Siempre eres bienvenido a visitarnos!</p>
+      </div>
+    </section>
+  </main>
+
+  <footer class="bg-lime-800 text-white py-6 text-center">
+    <p>© 2025 Iglesia Cristiana Veredas Verdes - Todos los derechos reservados</p>
+  </footer>
+
+  <script>
+    const openSidebarButton = document.getElementById('open-sidebar-button');
+    const closeSidebarButton = document.getElementById('close-sidebar-button');
+    const sidebar = document.getElementById('sidebar');
+    // const mainContent = document.querySelector('main'); // No es necesario si no lo usas para empujar el contenido
+
+    openSidebarButton.addEventListener('click', () => {
+      sidebar.classList.remove('-translate-x-full');
+      sidebar.classList.add('translate-x-0');
+      document.body.classList.add('overflow-hidden'); 
+    });
+
+    closeSidebarButton.addEventListener('click', () => {
+      sidebar.classList.remove('translate-x-0');
+      sidebar.classList.add('-translate-x-full');
+      document.body.classList.remove('overflow-hidden');
+    });
+
+    // Cierra el sidebar al hacer clic en un enlace del sidebar
+    const sidebarLinks = sidebar.querySelectorAll('a');
+    sidebarLinks.forEach(link => {
+      link.addEventListener('click', () => {
+        sidebar.classList.remove('translate-x-0');
+        sidebar.classList.add('-translate-x-full');
+        document.body.classList.remove('overflow-hidden');
+      });
+    });
+  </script>
+
+</body>
+</html>
